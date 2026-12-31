@@ -85,3 +85,21 @@ print(df.shape)
 # Check column names
 print("\nColumn Names:")
 print(df.columns.tolist())
+print("\nTransaction Types:")
+print(df["transaction_type"].value_counts())
+print("\nInvalid Amounts:")
+print((df["amount_inr"] <= 0).sum())
+print("\nKYC Status:")
+print(df["kyc_status"].value_counts())
+# Save cleaned transaction dataset
+
+output_path = os.path.join(
+    BASE_DIR,
+    "data",
+    "processed",
+    "investor_transactions_cleaned.csv"
+)
+
+df.to_csv(output_path, index=False)
+
+print("Cleaned transaction dataset saved successfully!")
