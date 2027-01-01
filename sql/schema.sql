@@ -50,4 +50,4 @@ CREATE TABLE sip_monthly (
     month TEXT PRIMARY KEY, sip_inflow_crore REAL, active_sip_accounts_crore REAL,
     new_sip_accounts_lakh REAL, sip_aum_lakh_crore REAL, yoy_growth_pct REAL
 );
--- industry_folios is created by build_db.py from the raw folio file
+-- industry_folios is created by scripts/etl_pipeline.py from the raw folio file
